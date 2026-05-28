@@ -51,7 +51,6 @@
 		"vite": "https://pkg.pr.new/voidzero-dev/vite-plus/@voidzero-dev/vite-plus-core@1588",
 		"vite-plugin-dts": "4.5.4",
 		"vite-plus": "https://pkg.pr.new/voidzero-dev/vite-plus@1588",
-		"vitest": "^4.1.5",
 		"webdriverio": "9.27.0"
 	},
 	"engines": {
