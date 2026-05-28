@@ -48,10 +48,10 @@
 	"devDependencies": {
 		"@vitest/coverage-v8": "4.1.5",
 		"release-it": "20.0.1",
-		"vite": "npm:@voidzero-dev/vite-plus-core@0.1.16",
+		"vite": "https://pkg.pr.new/voidzero-dev/vite-plus/@voidzero-dev/vite-plus-core@1588",
 		"vite-plugin-dts": "4.5.4",
-		"vite-plus": "0.1.19",
-		"vitest": "npm:@voidzero-dev/vite-plus-test@0.1.16",
+		"vite-plus": "https://pkg.pr.new/voidzero-dev/vite-plus@1588",
+		"vitest": "^4.1.5",
 		"webdriverio": "9.27.0"
 	},
 	"engines": {
@@ -60,8 +60,8 @@
 	"packageManager": "pnpm@10.33.0",
 	"pnpm": {
 		"overrides": {
-			"vite": "npm:@voidzero-dev/vite-plus-core@0.1.16",
-			"vitest": "npm:@voidzero-dev/vite-plus-test@0.1.16"
+			"@voidzero-dev/vite-plus-core": "https://pkg.pr.new/voidzero-dev/vite-plus/@voidzero-dev/vite-plus-core@5577b0154f33d1480a3c96347e94fa5d2094de2e",
+			"@voidzero-dev/vite-plus-prompts": "https://pkg.pr.new/voidzero-dev/vite-plus/@voidzero-dev/vite-plus-prompts@5577b0154f33d1480a3c96347e94fa5d2094de2e"
 		}
 	}
 }
