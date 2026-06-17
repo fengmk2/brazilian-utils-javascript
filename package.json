@@ -46,6 +46,7 @@
 		"release": "release-it"
 	},
 	"devDependencies": {
+		"@vitest/browser-webdriverio": "4.1.9",
 		"@vitest/coverage-v8": "4.1.9",
 		"release-it": "20.0.1",
 		"vite": "https://pkg.pr.new/voidzero-dev/vite-plus/@voidzero-dev/vite-plus-core@1856",

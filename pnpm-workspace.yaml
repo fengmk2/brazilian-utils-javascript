@@ -1,17 +1,17 @@
 minimumReleaseAge: 60
 minimumReleaseAgeExclude:
-  - '@voidzero-dev/*'
+  - "@voidzero-dev/*"
   - vite-plus
-  - '@vitest/*'
+  - "@vitest/*"
   - vite
   - vitest
-  - '@oxc-project/*'
-  - '@oxlint/*'
+  - "@oxc-project/*"
+  - "@oxlint/*"
   - oxlint
   - oxfmt
   - oxlint-tsgolint
 blockExoticSubdeps: false
 
 overrides:
-  vite: 'https://pkg.pr.new/voidzero-dev/vite-plus/@voidzero-dev/vite-plus-core@1856'
-  vitest: '4.1.9'
+  vite: "https://pkg.pr.new/voidzero-dev/vite-plus/@voidzero-dev/vite-plus-core@1856"
+  vitest: "4.1.9"
