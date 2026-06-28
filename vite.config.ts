@@ -8,6 +8,9 @@ import { webdriverio } from "vite-plus/test/browser-webdriverio";
 const rootDir = dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
+	staged: {
+		"*": "vp check --fix",
+	},
 	fmt: {
 		ignorePatterns: ["dist", "coverage", "docs"],
 		singleQuote: false,

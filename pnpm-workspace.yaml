@@ -1,0 +1,18 @@
+overrides:
+  vite: "catalog:"
+  vitest: "catalog:"
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.941383b070d18b3e1ae20738d80019a0b72a398a
+  vitest: 4.1.9
+  vite-plus: 0.0.0-commit.941383b070d18b3e1ae20738d80019a0b72a398a
+  "@vitest/browser-webdriverio": 4.1.9
+allowBuilds:
+  edgedriver: true
+  geckodriver: true
+peerDependencyRules:
+  allowAny:
+    - vite
+    - vitest
+  allowedVersions:
+    vite: "*"
+    vitest: "*"
